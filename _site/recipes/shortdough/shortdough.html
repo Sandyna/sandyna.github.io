@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+	<head>
+	<meta charset="utf-8">
+		<title>Cook Book</title>
+		<link rel="stylesheet" href="/assets/css/bulma.min.css">
+		<link rel="stylesheet" href="/assets/css/styles.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	</head>
+
+	<body>
+
+	<section class="hero">
+	  <div class="hero-body">
+		<div class="container" style="margin-left: 8.3%">
+		  <h1 class="title" style="margin:50px auto 50px 0px; color:#4D5440;">
+			Cook Book 3003
+		  </h1>
+		</div>
+	  </div>
+	</section>
+
+
+		<section class="columns">
+
+			<div class="column is-one-fifth  is-offset-1 ">
+				<div class="container">			
+					<div class="navi">
+						<h1>Menu</h1>
+						<ul>
+							<li><a href="/index.html">Recipe list</a></li>
+							<li><a href="/new_recipe.html">Add new recipe</a></li>
+							<li><a href="/plant_calendar/plant_calendar.html">Plant Calendar</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="column is-two-fifths">
+				<div class="content">
+					<h1> Short dough, short pastry, linecké </h1>
+
+<div class="recipe_body">
+	Time: time <br/>
+	Servings: servings <br/>
+	Source: <a href=source> source </a> <br/>
+	Tags:  untested,	 tested,	 savory,	 sweet,	 snack,	 main-course,	 side-dish,	 dessert,	 drink,	 simple,	 medium-effort,	 vegetarian,	 milk-free,	 support-files	 <br/>
+	
+	<p>Short dough is characterized by a high fat to flour ratio, around 1:2, and by cutting/coating/crumbling/rubbing the fat in flour. The dough is crumbly rather than stretchy. Ideal for pies, pastries, tarts and simple cookies. <br />
+There are both savoury and sweet versions available. The ratios vary slightly based on what recipe you find. Sometimes eggs or yolks are used. <br /></p>
+
+<h2 id="short-dough-types">Short Dough Types</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Sugar</th>
+      <th>Egg</th>
+      <th>Use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Shortcrust (UK)</td>
+      <td>None/little</td>
+      <td>No</td>
+      <td>Savoury/sweet pies</td>
+    </tr>
+    <tr>
+      <td>Pâte Brisée (FR)</td>
+      <td>None</td>
+      <td>Sometimes</td>
+      <td>Quiches, tarts</td>
+    </tr>
+    <tr>
+      <td>Pâte Sucrée (FR)</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Sweet tart shells</td>
+    </tr>
+    <tr>
+      <td>Pâte Sablée (FR)</td>
+      <td>Yes (more)</td>
+      <td>Yes</td>
+      <td>Crumbly tart shells</td>
+    </tr>
+    <tr>
+      <td>Mürbeteig / Linecké</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Cookies, tarts</td>
+    </tr>
+    <tr>
+      <td>Crostata (IT)</td>
+      <td>Yes</td>
+      <td>Sometimes</td>
+      <td>Jam tarts</td>
+    </tr>
+    <tr>
+      <td>Speculaas (BE/NL)</td>
+      <td>Yes</td>
+      <td>Yes</td>
+      <td>Spiced cookies</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="ingredients">Ingredients</h2>
+<ul>
+  <li>3 Ingredients</li>
+  <li>1/2 Go</li>
+  <li>2 Here</li>
+</ul>
+
+<h2 id="instructions">Instructions</h2>
+<p>Instructions<br />
+Go<br />
+br<br /></p>
+
+
+	<img src=./image.jpg></img>
+	
+	
+</div>
+
+
+				</div>
+			</div>
+			
+		</section>
+		
+		<div class="footer">
+			<em>Designed by me in 2019. I stole the pictures from the Internet. </em>
+		</div>
+	
+		<script>
+		document.addEventListener("DOMContentLoaded", function () {
+		  const buttons = document.querySelectorAll(".category-filter");
+		  const recipes = document.querySelectorAll(".recipe-item");
+		  const selectedTags = new Set();
+
+		  function filterRecipes() {
+			recipes.forEach(recipe => {
+			  const tags = recipe.dataset.tags.split(' ');
+			  // AND logic: show only if all selectedTags are in recipe.tags
+			  const show = Array.from(selectedTags).every(tag => tags.includes(tag));
+			  recipe.style.display = show ? "list-item" : "none";
+			});
+		  }
+
+		  buttons.forEach(button => {
+			button.addEventListener("click", function (e) {
+			  e.preventDefault();
+			  const tag = this.dataset.tag.toLowerCase();
+
+			  // toggle selection
+			  if (selectedTags.has(tag)) {
+				selectedTags.delete(tag);
+				this.classList.remove("selected");
+			  } else {
+				selectedTags.add(tag);
+				this.classList.add("selected");
+			  }
+
+			  filterRecipes();
+			});
+		  });
+		});
+		</script>
+	</body>
+</html>

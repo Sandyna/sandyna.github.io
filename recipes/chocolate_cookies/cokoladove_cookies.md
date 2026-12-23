@@ -23,5 +23,6 @@ tags:
 * 1 lyžička kypriaceho prášku
 
 ## Instructions
+Vo vodnom kúpeli si rozpustíme čokoládu s maslom a kakaom a odstavíme z ohňa. Celé vajíčka vyšľaháme s kryštálovým cukrom do peny, pridáme múku zmiešanú s kypriacim práškom, premiešame a nakoniec aj čokoládovú zmes. <br/>
 Rúru zapneme na 180°C, plech vystelieme papierom na pečenie. <br/>
-Vo vodnom kúpeli si rozpustíme čokoládu s maslom a kakaom a odstavíme z ohňa. Celé vajíčka vyšľaháme s kryštálovým cukrom do peny, pridáme múku zmiešanú s kypriacim práškom, premiešame a nakoniec aj čokoládovú zmes. Mokrými rukami odoberáme z cesta a tvarujeme placky na plechu (trocha ďalej od seba). Pečieme cca 12 minút.<br/>
+Cesto dáme na cca 30min do chladničky. Mokrými rukami odoberáme z cesta a tvarujeme placky na plechu (trocha ďalej od seba). Pečieme cca 12 minút.<br/>

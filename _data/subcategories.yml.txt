@@ -1,0 +1,16 @@
+dessert:
+  - cake
+  - pastry
+  - cookies
+  - cheesecake
+  - creams
+seasonal:
+  - spring
+  - summer
+  - autumn
+  - winter
+by-cuisine:
+  - french
+  - italian
+  - japanese
+  - american

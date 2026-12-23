@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+	<head>
+	<meta charset="utf-8">
+		<title>Cook Book</title>
+		<link rel="stylesheet" href="/assets/css/bulma.min.css">
+		<link rel="stylesheet" href="/assets/css/styles.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	</head>
+
+	<body>
+
+	<section class="hero">
+	  <div class="hero-body">
+		<div class="container" style="margin-left: 8.3%">
+		  <h1 class="title" style="margin:50px auto 50px 0px; color:#4D5440;">
+			Cook Book 3003
+		  </h1>
+		</div>
+	  </div>
+	</section>
+
+
+		<section class="columns">
+
+			<div class="column is-one-fifth  is-offset-1 ">
+				<div class="container">			
+					<div class="navi">
+						<h1>Menu</h1>
+						<ul>
+							<li><a href="/index.html">Recipe list</a></li>
+							<li><a href="/new_recipe.html">Add new recipe</a></li>
+							<li><a href="/plant_calendar/plant_calendar.html">Plant Calendar</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="column is-two-fifths">
+				<div class="content">
+					<h1> Jello shots, Mojito & Piña colada </h1>
+
+<div class="recipe_body">
+	Time: time <br/>
+	Servings: servings <br/>
+	Source: <a href=Sandyna, https://jordibordas.com/en/blog/como-combinar-alcoholes-y-gelificantes-en-pasteleria/> Sandyna, https://jordibordas.com/en/blog/como-combinar-alcoholes-y-gelificantes-en-pasteleria/ </a> <br/>
+	Tags:  tested,	 sweet,	 dessert,	 simple,	 gluten-free,	 milk-free	 <br/>
+	
+	<p>My silicone form with 6 half-speheres is 275ml, the one with 15 cylinders is 300ml. <br />
+There’s a maximum concentration of alcohol that gelatine can handle. Depends on the gelling agent too. 35% rum should be okay for most. <br /></p>
+
+<h2 id="mojito-jello">Mojito jello</h2>
+<ul>
+  <li>Gelatin</li>
+  <li>Lime</li>
+  <li>Brown sugar</li>
+  <li>Mint</li>
+  <li>Rum</li>
+</ul>
+
+<h2 id="instructions">Instructions</h2>
+<p>Thiiiin lime slices at the top. <br /></p>
+
+<h2 id="piña-colada-jello">Piña colada Jello</h2>
+<ul>
+  <li>Gelatin</li>
+  <li>Pineapple juice</li>
+  <li>Canned pineapple</li>
+  <li>Coconut cream</li>
+  <li>Rum</li>
+</ul>
+
+<h2 id="instructions-1">Instructions</h2>
+<p>Remember that pineapple fucks up gelatin. You need to simmer it for 10 minutes or so to deactivate the enzyme. Also mix ingredients for this one together, layers are no good for it. <br /></p>
+
+
+	<img src=./image.jpg></img>
+	
+	
+</div>
+
+
+				</div>
+			</div>
+			
+		</section>
+		
+		<div class="footer">
+			<em>Designed by me in 2019. I stole the pictures from the Internet. </em>
+		</div>
+	
+		<script>
+		document.addEventListener("DOMContentLoaded", function () {
+		  const buttons = document.querySelectorAll(".category-filter");
+		  const recipes = document.querySelectorAll(".recipe-item");
+		  const selectedTags = new Set();
+
+		  function filterRecipes() {
+			recipes.forEach(recipe => {
+			  const tags = recipe.dataset.tags.split(' ');
+			  // AND logic: show only if all selectedTags are in recipe.tags
+			  const show = Array.from(selectedTags).every(tag => tags.includes(tag));
+			  recipe.style.display = show ? "list-item" : "none";
+			});
+		  }
+
+		  buttons.forEach(button => {
+			button.addEventListener("click", function (e) {
+			  e.preventDefault();
+			  const tag = this.dataset.tag.toLowerCase();
+
+			  // toggle selection
+			  if (selectedTags.has(tag)) {
+				selectedTags.delete(tag);
+				this.classList.remove("selected");
+			  } else {
+				selectedTags.add(tag);
+				this.classList.add("selected");
+			  }
+
+			  filterRecipes();
+			});
+		  });
+		});
+		</script>
+	</body>
+</html>

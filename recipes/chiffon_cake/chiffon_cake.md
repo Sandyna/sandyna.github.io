@@ -40,8 +40,9 @@ In another bowl or jug, whisk together egg yolks, water, oil, and vanilla until 
 Add liquid mix into the dry mix, whisk until well combined. <br/>
 In another bowl, ideally a stand mixer, beat the egg whites on medium-high speed, until stiff peaks form. <br/>
 Fold one-fourth of the egg whites into the flour mixture, until just combined. Gently fold in the remaining egg whites. <br/>
-Spoon batter into an ungreased 25cm tube pan (bábovková?) Run a butter knife gently through the batter to release any potential air pockets. <br/>
+Spoon batter into an ungreased 25cm tube pan. Run a butter knife gently through the batter to release any potential air pockets. <br/>
 Bake on the lowest rack for 1 hour or until a wooden pick inserted in the center comes out clean. (Cake should spring back when gently poked with your finger.) Invert the pan onto a wire rack and let the cake cool completely in the pan. When cooled, gently run a knife around the edges of the pan to release the cake. <br/>
+Notes: Don't put baking paper on the bottom; it needs to stick to it while it cools upside-down. Down-scaled to 6 eggs for a 20cm tin, made a huge dome, would go with 5 next time. Used half the sugar with the egg whites. If replacing cream of tartart with lemon juice, pour it in before stiff peaks - it'll gain stiffness from it, I think. <br/>
 
 # Cream cheese version
 
